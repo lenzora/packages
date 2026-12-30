@@ -1,25 +1,30 @@
 # Lenzora Packages
 
-Official public CLI and SDK distribution repository for [Lenzora](https://lenzora.app) visual regression testing.
+Official public distribution repository for [Lenzora](https://lenzora.app) visual regression testing companions — CLI, Playwright & Cypress SDKs, WordPress Companion Plugin, and Chrome/Firefox MV3 Browser Extensions.
 
-Packages are published here as zero-auth GitHub Release tarballs (`.tgz`) with SHA-256 checksums. Future npm registry releases will use the exact same package names (`@lenzora/cli`, `@lenzora/playwright`, `@lenzora/cypress`), exports, and CLI commands.
+Packages are published here as zero-auth GitHub Release archives with SHA-256 checksums. Future npm registry releases for `@lenzora/cli`, `@lenzora/playwright`, and `@lenzora/cypress` will use the exact same package names, exports, and CLI commands.
 
-## Packages
+For CI workflows, use the public GitHub Action: **[`lenzora/action@v1`](https://github.com/lenzora/action)**.
 
-| Package | Version | Direct GitHub Release Install | Docs |
+## Packages & Downloads
+
+| Artifact | Version | Direct Zero-Auth Download / Install | Docs |
 | --- | --- | --- | --- |
-| [`@lenzora/cli`](packages/cli/README.md) | `1.0.0` | `npm install -g https://github.com/lenzora/packages/releases/download/cli-v1.0.0/lenzora-cli-1.0.0.tgz` | [CLI docs](https://lenzora.app/docs/integrations/cli) |
+| [`@lenzora/cli`](packages/cli/README.md) | `1.0.1` | `npm install -g https://github.com/lenzora/packages/releases/download/cli-v1.0.1/lenzora-cli-1.0.1.tgz` | [CLI docs](https://lenzora.app/docs/integrations/cli) |
 | [`@lenzora/playwright`](packages/playwright-sdk/README.md) | `1.0.0` | `npm install --save-dev https://github.com/lenzora/packages/releases/download/playwright-sdk-v1.0.0/lenzora-playwright-1.0.0.tgz` | [Playwright SDK docs](https://lenzora.app/docs/integrations/playwright-sdk) |
 | [`@lenzora/cypress`](packages/cypress-sdk/README.md) | `1.0.0` | `npm install --save-dev https://github.com/lenzora/packages/releases/download/cypress-sdk-v1.0.0/lenzora-cypress-1.0.0.tgz` | [Docs](https://lenzora.app/docs) |
+| `lenzora-companion` (WordPress) | `1.0.0` | [`lenzora-companion-1.0.0.zip`](https://github.com/lenzora/packages/releases/download/wp-plugin-v1.0.0/lenzora-companion-1.0.0.zip) | [WordPress docs](https://lenzora.app/docs/integrations/wordpress-plugin) |
+| Browser Extensions (Chrome & Firefox MV3) | `1.0.0` | [`lenzora-chrome-1.0.0.zip`](https://github.com/lenzora/packages/releases/download/browser-extension-v1.0.0/lenzora-chrome-1.0.0.zip) · [`lenzora-firefox-1.0.0.zip`](https://github.com/lenzora/packages/releases/download/browser-extension-v1.0.0/lenzora-firefox-1.0.0.zip) | [Extension docs](https://lenzora.app/docs/integrations/browser-extension) |
+| GitHub Action | `v1` (`1.0.0`) | `uses: lenzora/action@v1` ([repo](https://github.com/lenzora/action)) | [GitHub docs](https://lenzora.app/docs/integrations/github-app) |
 
 ## Quick Install (Zero Auth Required)
 
 ### `@lenzora/cli`
 
 ```bash
-npm install -g https://github.com/lenzora/packages/releases/download/cli-v1.0.0/lenzora-cli-1.0.0.tgz
+npm install -g https://github.com/lenzora/packages/releases/download/cli-v1.0.1/lenzora-cli-1.0.1.tgz
 # or run without global install
-npx --yes --package=https://github.com/lenzora/packages/releases/download/cli-v1.0.0/lenzora-cli-1.0.0.tgz lenzora --help
+npx --yes --package=https://github.com/lenzora/packages/releases/download/cli-v1.0.1/lenzora-cli-1.0.1.tgz lenzora --help
 ```
 
 ### `@lenzora/playwright`
@@ -40,17 +45,18 @@ pnpm add -D https://github.com/lenzora/packages/releases/download/cypress-sdk-v1
 
 ## Verify SHA-256 Checksums
 
-Each release attaches a matching `.sha256` file alongside its `.tgz` tarball. Example:
+Each release attaches a matching `.sha256` file alongside its archive. Example:
 
 ```bash
-curl -fsSL -O https://github.com/lenzora/packages/releases/download/cli-v1.0.0/lenzora-cli-1.0.0.tgz
-curl -fsSL -O https://github.com/lenzora/packages/releases/download/cli-v1.0.0/lenzora-cli-1.0.0.tgz.sha256
-sha256sum -c lenzora-cli-1.0.0.tgz.sha256
+curl -fsSL -O https://github.com/lenzora/packages/releases/download/wp-plugin-v1.0.0/lenzora-companion-1.0.0.zip
+curl -fsSL -O https://github.com/lenzora/packages/releases/download/wp-plugin-v1.0.0/lenzora-companion-1.0.0.zip.sha256
+sha256sum -c lenzora-companion-1.0.0.zip.sha256
 ```
 
 ## Links
 
 - Website: https://lenzora.app
 - Documentation: https://lenzora.app/docs
+- GitHub Action: https://github.com/lenzora/action
 - Security: https://lenzora.app/security
 - License: MIT (see [LICENSE](LICENSE))

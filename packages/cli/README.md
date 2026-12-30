@@ -7,9 +7,9 @@ Official standalone CLI for [Lenzora](https://lenzora.app) — run deterministic
 ### From GitHub Releases (available now — zero auth required)
 
 ```bash
-npm install -g https://github.com/lenzora/packages/releases/download/cli-v1.0.0/lenzora-cli-1.0.0.tgz
+npm install -g https://github.com/lenzora/packages/releases/download/cli-v1.0.1/lenzora-cli-1.0.1.tgz
 # or run without global install
-npx --yes --package=https://github.com/lenzora/packages/releases/download/cli-v1.0.0/lenzora-cli-1.0.0.tgz lenzora --help
+npx --yes --package=https://github.com/lenzora/packages/releases/download/cli-v1.0.1/lenzora-cli-1.0.1.tgz lenzora --help
 ```
 
 ### From npm (once published)
@@ -33,7 +33,7 @@ Then install or run from the generated tarball (or link the local directory):
 
 ```bash
 # Install globally from packed tarball
-npm install -g /path/to/lenzora/packages/cli/lenzora-cli-1.0.0.tgz
+npm install -g /path/to/lenzora/packages/cli/lenzora-cli-1.0.1.tgz
 # or link locally from packages/cli
 pnpm --dir packages/cli link --global
 ```
@@ -67,7 +67,7 @@ Set `LENZORA_API_KEY` (`lz_live_...`) in your CI environment.
 lenzora init --org <orgId> --project <projectId> --url https://staging.example.com --with-github-action
 ```
 
-Creates `lenzora.config.json` (and optionally `.github/workflows/lenzora.yml` referencing the early-access `alimuzzaman/lenzora@v1` Action, or you can invoke `POST /api/v1/orgs/{orgId}/projects/{projectId}/verify` directly). When signed in, `lenzora init` auto-detects organizations and projects via the API.
+Creates `lenzora.config.json` (and optionally `.github/workflows/lenzora.yml` referencing the public `lenzora/action@v1` Action, or you can invoke `POST /api/v1/orgs/{orgId}/projects/{projectId}/verify` directly). When signed in, `lenzora init` auto-detects organizations and projects via the API.
 
 ## Visual Verification (`lenzora verify`)
 
